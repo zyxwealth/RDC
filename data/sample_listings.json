@@ -690,6 +690,24 @@
     "reserve": "Reserve Not Met"
   },
   {
+    "city": "Sacramento",
+    "damage": "",
+    "fees_est": 0,
+    "fmv": 20000,
+    "found": "2026-11-29",
+    "id": "FBMP-1145902948421974",
+    "make": "Ford",
+    "miles": 147000,
+    "model": "F-150 Lariat SuperCrew",
+    "price": 3000,
+    "source": "Facebook Marketplace",
+    "state": "CA",
+    "title": "Unknown",
+    "transport_buffer": 0,
+    "url": "https://www.facebook.com/marketplace/item/1145902948421974",
+    "year": 2018
+  },
+  {
     "id": "GOVDEALS-8028-3247",
     "source": "GovDeals",
     "state": "CA",
@@ -1943,6 +1961,24 @@
     "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/lpp/0926/2788218dcc4a41ada009a2b376c2cf3f_ful.jpg"
   },
   {
+    "city": "Sacramento",
+    "damage": "",
+    "fees_est": 0,
+    "fmv": 7000,
+    "found": "2026-11-29",
+    "id": "FBMP-1577256166939607",
+    "make": "Toyota",
+    "miles": 168000,
+    "model": "Camry SE",
+    "price": 2000,
+    "source": "Facebook Marketplace",
+    "state": "CA",
+    "title": "Unknown",
+    "transport_buffer": 0,
+    "url": "https://www.facebook.com/marketplace/item/1577256166939607",
+    "year": 2012
+  },
+  {
     "id": "COPART-71254656",
     "source": "Copart",
     "state": "CA",
@@ -2521,6 +2557,24 @@
     "ends_at": "2026-12-02T09:00:00-08:00"
   },
   {
+    "city": "Sacramento",
+    "damage": "",
+    "fees_est": 0,
+    "fmv": 2800,
+    "found": "2026-11-29",
+    "id": "FBMP-1526931909482941",
+    "make": "Honda",
+    "miles": 200000,
+    "model": "Civic Hybrid",
+    "price": 1000,
+    "source": "Facebook Marketplace",
+    "state": "CA",
+    "title": "Unknown",
+    "transport_buffer": 0,
+    "url": "https://www.facebook.com/marketplace/item/1526931909482941",
+    "year": 2004
+  },
+  {
     "id": "GOVDEALS-19475-478",
     "source": "GovDeals",
     "state": "CA",
@@ -2950,6 +3004,24 @@
     "fmv": 5500,
     "url": "https://www.govdeals.com/en/asset/377/19403",
     "ends_at": "2026-12-03T07:42:00-08:00"
+  },
+  {
+    "city": "",
+    "damage": "",
+    "fees_est": 0,
+    "fmv": 3300,
+    "found": "2026-11-29",
+    "id": "FBMP-1640999470713196",
+    "make": "Honda",
+    "miles": 140000,
+    "model": "Civic DX",
+    "price": 1400,
+    "source": "Facebook Marketplace",
+    "state": "CA",
+    "title": "Unknown",
+    "transport_buffer": 0,
+    "url": "https://www.facebook.com/marketplace/item/1640999470713196",
+    "year": 2005
   },
   {
     "id": "COPART-73780966",
