@@ -13,6 +13,13 @@ function pct(n){
   return (n*100).toFixed(1) + '%';
 }
 
+function fmtEnds(iso){
+  if (!iso) return null;
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return null;
+  return d.toLocaleString('en-US',{timeZone:'America/Los_Angeles',month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit'}) + ' PT';
+}
+
 function dealRatio(item, includeFeesAndTransport){
   const base = item.price ?? 0;
   const fees = includeFeesAndTransport ? (item.fees_est ?? 0) : 0;
@@ -79,6 +86,17 @@ function render(items, f){
     const deal = it._deal;
     const dealClass = deal <= 0.5 ? 'good' : 'bad';
 
+    // Labeled prices: never show one bare "auction price" — say which
+    // number it is, and show the auction deadline next to the bid.
+    const priceLabel = it.buy_it_now != null ? 'Buy It Now'
+      : (it.current_bid != null ? 'Current bid'
+      : (it.source === 'Facebook Marketplace' ? 'Asking price' : 'Auction price'));
+    const priceBits = [];
+    if (it.buy_it_now != null) priceBits.push(`<span class="pill">Buy It Now: ${money(it.buy_it_now)}</span>`);
+    if (it.current_bid != null) priceBits.push(`<span class="pill">Current bid: ${money(it.current_bid)}</span>`);
+    const endsTxt = fmtEnds(it.sale_date || it.ends_at);
+    if (endsTxt) priceBits.push(`<span class="pill">Auction ends: ${endsTxt}</span>`);
+
     const el = document.createElement('div');
     el.className = 'card';
     el.innerHTML = `
@@ -97,10 +115,11 @@ function render(items, f){
           <span class="pill">Damage: ${it.damage}</span>
           <span class="pill">ID: ${it.id}</span>
         </div>
+        ${priceBits.length ? `<div class="pills">${priceBits.join('')}</div>` : ''}
 
         <div class="kpis">
           <div class="kpi">
-            <div class="k">Auction price</div>
+            <div class="k">${priceLabel}</div>
             <div class="v">${money(it.price)}</div>
           </div>
           <div class="kpi">
