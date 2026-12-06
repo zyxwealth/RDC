@@ -14,6 +14,7 @@
     "buy_it_now": null,
     "current_bid": 150.0,
     "sale_date": "2026-12-07T18:30:00-08:00",
+    "max_bid": 4000,
     "fees_est": 18.75,
     "transport_buffer": 500,
     "fmv": 8000,
@@ -37,6 +38,7 @@
     "buy_it_now": null,
     "current_bid": 100.0,
     "sale_date": "2026-12-07T19:45:00-08:00",
+    "max_bid": 3500,
     "fees_est": 12.5,
     "transport_buffer": 500,
     "fmv": 7000,
@@ -57,14 +59,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 300,
-    "buy_it_now": null,
+    "buy_it_now": 300,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 3000,
     "url": "https://www.craigslist.org/view/d/sacramento-2003-toyota-camry/5Utm3TnTB74Yr5aUT4Yhsx",
-    "found": "2026-12-02"
+    "found": "2026-12-02",
+    "max_bid": 1500
   },
   {
     "id": "GOVDEALS-30240-324",
@@ -81,6 +84,7 @@
     "buy_it_now": null,
     "current_bid": 700.0,
     "sale_date": "2026-12-07T18:30:00-08:00",
+    "max_bid": 5000,
     "fees_est": 87.5,
     "transport_buffer": 500,
     "fmv": 10000,
@@ -104,6 +108,7 @@
     "buy_it_now": null,
     "current_bid": 650.0,
     "sale_date": "2026-12-07T18:30:00-08:00",
+    "max_bid": 4500,
     "fees_est": 81.25,
     "transport_buffer": 500,
     "fmv": 9000,
@@ -127,6 +132,7 @@
     "buy_it_now": null,
     "current_bid": 2000.0,
     "sale_date": "2026-12-14T11:00:00-08:00",
+    "max_bid": 9000,
     "fees_est": 250.0,
     "transport_buffer": 500,
     "fmv": 18000,
@@ -146,14 +152,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 400,
-    "buy_it_now": null,
+    "buy_it_now": 400,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 2500,
     "url": "https://www.facebook.com/marketplace/item/1587770142598800",
-    "found": "2026-11-30"
+    "found": "2026-11-30",
+    "max_bid": 1250
   },
   {
     "id": "GOVDEALS-26468-881",
@@ -170,6 +177,7 @@
     "buy_it_now": null,
     "current_bid": 201.0,
     "sale_date": "2026-12-07T11:40:00-08:00",
+    "max_bid": 2250,
     "fees_est": 25.12,
     "transport_buffer": 500,
     "fmv": 4500,
@@ -193,6 +201,7 @@
     "buy_it_now": 950,
     "current_bid": 900,
     "sale_date": "2026-12-04T11:00:00-08:00",
+    "max_bid": 4482,
     "transport_buffer": 500,
     "fmv": 8964,
     "url": "https://www.copart.com/lot/63827066",
@@ -213,6 +222,7 @@
     "buy_it_now": null,
     "current_bid": 1500.0,
     "sale_date": "2026-12-07T18:30:00-08:00",
+    "max_bid": 6500,
     "fees_est": 187.5,
     "transport_buffer": 500,
     "fmv": 13000,
@@ -236,6 +246,7 @@
     "buy_it_now": null,
     "current_bid": 100.0,
     "sale_date": "2026-12-07T12:00:00-08:00",
+    "max_bid": 1750,
     "fees_est": 12.5,
     "transport_buffer": 500,
     "fmv": 3500,
@@ -256,14 +267,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 500,
-    "buy_it_now": null,
+    "buy_it_now": 500,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 2800,
     "url": "https://www.craigslist.org/view/d/fresno-2003-subaru-30-outback/ntxzaL5LDUQEd8sLe48E1S",
-    "found": "2026-12-05"
+    "found": "2026-12-05",
+    "max_bid": 1400
   },
   {
     "id": "COPART-58335996",
@@ -280,6 +292,7 @@
     "buy_it_now": 6785,
     "current_bid": 1100,
     "sale_date": "2026-12-08T12:00:00-08:00",
+    "max_bid": 19925,
     "transport_buffer": 500,
     "fmv": 39850,
     "url": "https://www.copart.com/lot/58335996",
@@ -300,6 +313,7 @@
     "buy_it_now": 900,
     "current_bid": 0,
     "sale_date": "2026-12-08T12:00:00-08:00",
+    "max_bid": 3650,
     "transport_buffer": 500,
     "fmv": 7300,
     "url": "https://www.copart.com/lot/79094406",
@@ -320,6 +334,7 @@
     "buy_it_now": 550,
     "current_bid": 0,
     "sale_date": null,
+    "max_bid": 2729,
     "transport_buffer": 500,
     "fmv": 5458,
     "url": "https://www.copart.com/lot/74100326"
@@ -339,6 +354,7 @@
     "buy_it_now": 1450,
     "current_bid": 1400,
     "sale_date": "2026-12-04T11:00:00-08:00",
+    "max_bid": 4744,
     "transport_buffer": 500,
     "fmv": 9487,
     "url": "https://www.copart.com/lot/73288116",
@@ -356,14 +372,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1234,
-    "buy_it_now": null,
+    "buy_it_now": 1234,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 6000,
     "url": "https://www.craigslist.org/view/d/fremont-2006-mini-cooper/knPKstHPPdNBFBD7QQdXzG",
-    "found": "2026-12-05"
+    "found": "2026-12-05",
+    "max_bid": 3000
   },
   {
     "id": "COPART-97386915",
@@ -380,6 +397,7 @@
     "buy_it_now": 1700,
     "current_bid": 950,
     "sale_date": "2026-12-07T12:00:00-08:00",
+    "max_bid": 5075,
     "transport_buffer": 500,
     "fmv": 10150,
     "url": "https://www.copart.com/lot/97386915",
@@ -400,6 +418,7 @@
     "buy_it_now": null,
     "current_bid": 2000.0,
     "sale_date": "2026-12-09T13:42:00-08:00",
+    "max_bid": 6000,
     "fees_est": 250.0,
     "transport_buffer": 500,
     "fmv": 12000,
@@ -423,6 +442,7 @@
     "buy_it_now": 1900,
     "current_bid": 1100,
     "sale_date": "2026-12-07T12:00:00-08:00",
+    "max_bid": 5075,
     "transport_buffer": 500,
     "fmv": 10150,
     "url": "https://www.copart.com/lot/97383435",
@@ -443,6 +463,7 @@
     "buy_it_now": null,
     "current_bid": 2000.0,
     "sale_date": "2026-12-07T18:30:00-08:00",
+    "max_bid": 5500,
     "fees_est": 250.0,
     "transport_buffer": 500,
     "fmv": 11000,
@@ -466,6 +487,7 @@
     "buy_it_now": 2550,
     "current_bid": 450,
     "sale_date": "2026-12-04T11:00:00-08:00",
+    "max_bid": 5950,
     "transport_buffer": 500,
     "fmv": 11900,
     "url": "https://www.copart.com/lot/69680696",
@@ -486,6 +508,7 @@
     "buy_it_now": null,
     "current_bid": 1400.0,
     "sale_date": "2026-12-07T18:30:00-08:00",
+    "max_bid": 4000,
     "fees_est": 175.0,
     "transport_buffer": 500,
     "fmv": 8000,
@@ -509,6 +532,7 @@
     "buy_it_now": 2100,
     "current_bid": 1700,
     "sale_date": "2026-12-10T12:00:00-08:00",
+    "max_bid": 4968,
     "transport_buffer": 500,
     "fmv": 9937,
     "url": "https://www.copart.com/lot/71592076",
@@ -529,6 +553,7 @@
     "buy_it_now": 700,
     "current_bid": 0,
     "sale_date": "2026-12-08T12:00:00-08:00",
+    "max_bid": 2250,
     "transport_buffer": 500,
     "fmv": 4500,
     "url": "https://www.copart.com/lot/46296296",
@@ -549,6 +574,7 @@
     "buy_it_now": 1100,
     "current_bid": 0,
     "sale_date": "2026-12-09T12:00:00-08:00",
+    "max_bid": 3000,
     "transport_buffer": 500,
     "fmv": 6000,
     "url": "https://www.copart.com/lot/64294746",
@@ -569,6 +595,7 @@
     "buy_it_now": 1500,
     "current_bid": 0,
     "sale_date": "2026-12-10T12:00:00-08:00",
+    "max_bid": 3750,
     "transport_buffer": 500,
     "fmv": 7500,
     "url": "https://www.copart.com/lot/72987895",
@@ -586,14 +613,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1600,
-    "buy_it_now": null,
+    "buy_it_now": 1600,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 6000,
     "url": "https://www.facebook.com/marketplace/item/1753753525771429",
-    "found": "2026-12-05"
+    "found": "2026-12-05",
+    "max_bid": 3000
   },
   {
     "id": "COPART-79682746",
@@ -610,6 +638,7 @@
     "buy_it_now": 1317,
     "current_bid": 0,
     "sale_date": "2026-12-10T12:00:00-08:00",
+    "max_bid": 3400,
     "transport_buffer": 500,
     "fmv": 6800,
     "url": "https://www.copart.com/lot/79682746",
@@ -627,14 +656,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1000,
-    "buy_it_now": null,
+    "buy_it_now": 1000,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 3500,
     "url": "https://www.craigslist.org/view/d/novato-2001-harley-davidson-xl-sportster/wBxh8ZppBHK1XeWNLr4rRv",
-    "found": "2026-12-02"
+    "found": "2026-12-02",
+    "max_bid": 1750
   },
   {
     "id": "GOVDEALS-30240-347",
@@ -651,6 +681,7 @@
     "buy_it_now": null,
     "current_bid": 3000.0,
     "sale_date": "2026-12-07T18:30:00-08:00",
+    "max_bid": 6500,
     "fees_est": 375.0,
     "transport_buffer": 500,
     "fmv": 13000,
@@ -671,14 +702,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 750,
-    "buy_it_now": null,
+    "buy_it_now": 750,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 2500,
     "url": "https://www.craigslist.org/view/d/roseville-hunter-green-sebring/mo8UvWh1piHXGtPf2drKCA",
-    "found": "2026-12-01"
+    "found": "2026-12-01",
+    "max_bid": 1250
   },
   {
     "id": "CL-8009905278",
@@ -692,14 +724,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1500,
-    "buy_it_now": null,
+    "buy_it_now": 1500,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 5000,
     "url": "https://www.craigslist.org/view/d/sacramento-deal-reliable-honda-accord/wocmVmD8SBgpfZg8hMzvaY",
-    "found": "2026-12-02"
+    "found": "2026-12-02",
+    "max_bid": 2500
   },
   {
     "id": "FBMP-1693481172218811",
@@ -713,14 +746,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 550,
-    "buy_it_now": null,
+    "buy_it_now": 550,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 1800,
     "url": "https://www.facebook.com/marketplace/item/1693481172218811",
-    "found": "2026-12-05"
+    "found": "2026-12-05",
+    "max_bid": 900
   },
   {
     "id": "CL-8008856247",
@@ -734,14 +768,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 2000,
-    "buy_it_now": null,
+    "buy_it_now": 2000,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 6500,
     "url": "https://www.craigslist.org/view/8008856247",
-    "found": "2026-12-01"
+    "found": "2026-12-01",
+    "max_bid": 3250
   },
   {
     "id": "COPART-56247706",
@@ -758,6 +793,7 @@
     "buy_it_now": 1300,
     "current_bid": 0,
     "sale_date": "2026-12-08T12:00:00-08:00",
+    "max_bid": 2750,
     "transport_buffer": 500,
     "fmv": 5500,
     "url": "https://www.copart.com/lot/56247706",
@@ -778,6 +814,7 @@
     "buy_it_now": 2550,
     "current_bid": 1100,
     "sale_date": null,
+    "max_bid": 4638,
     "transport_buffer": 500,
     "fmv": 9275,
     "url": "https://www.copart.com/lot/78848726"
@@ -794,14 +831,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1300,
-    "buy_it_now": null,
+    "buy_it_now": 1300,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 3600,
     "url": "https://www.craigslist.org/view/d/san-mateo-2003-honda-accord-for-sale/t3PcPL69658ytejk2ieMFH",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 1800
   },
   {
     "id": "CL-8002238586",
@@ -815,14 +853,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 950,
-    "buy_it_now": null,
+    "buy_it_now": 950,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 2600,
     "url": "https://www.craigslist.org/view/d/rocklin-1993-suzuki-intruder-800cc-low/czNbjoSzy2zhoy4H5PQrLZ",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 1300
   },
   {
     "id": "GOVDEALS-29477-724",
@@ -839,6 +878,7 @@
     "buy_it_now": null,
     "current_bid": 1676.0,
     "sale_date": "2026-12-09T18:00:00-08:00",
+    "max_bid": 3250,
     "fees_est": 209.5,
     "transport_buffer": 500,
     "fmv": 6500,
@@ -861,6 +901,7 @@
     "buy_it_now": 1500,
     "current_bid": 150,
     "sale_date": "2026-12-08T12:00:00-08:00",
+    "max_bid": 2629,
     "transport_buffer": 500,
     "fmv": 5258,
     "url": "https://www.copart.com/lot/74069616",
@@ -881,6 +922,7 @@
     "buy_it_now": 10000,
     "current_bid": 2000,
     "sale_date": "2026-12-07T09:00:00-08:00",
+    "max_bid": 13776,
     "transport_buffer": 500,
     "fmv": 27552,
     "url": "https://www.copart.com/lot/74038746"
@@ -900,6 +942,7 @@
     "buy_it_now": 4100,
     "current_bid": 200,
     "sale_date": "2026-12-08T11:00:00-08:00",
+    "max_bid": 6000,
     "transport_buffer": 500,
     "fmv": 12000,
     "url": "https://www.copart.com/lot/73770936",
@@ -920,6 +963,7 @@
     "buy_it_now": 1250,
     "current_bid": 0,
     "sale_date": null,
+    "max_bid": 2214,
     "transport_buffer": 500,
     "fmv": 4428,
     "url": "https://www.copart.com/lot/76946566"
@@ -939,6 +983,7 @@
     "buy_it_now": null,
     "current_bid": 1500.0,
     "sale_date": "2026-12-07T18:30:00-08:00",
+    "max_bid": 2750,
     "fees_est": 187.5,
     "transport_buffer": 500,
     "fmv": 5500,
@@ -959,14 +1004,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1200,
-    "buy_it_now": null,
+    "buy_it_now": 1200,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 3000,
     "url": "https://www.craigslist.org/view/d/sacramento-2008-gmc-acadia-slt-awd/4dYcmLvDTjzL33GKa7e5Gw",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 1500
   },
   {
     "id": "CL-8004511035",
@@ -980,14 +1026,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1530,
-    "buy_it_now": null,
+    "buy_it_now": 1530,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 3800,
     "url": "https://www.craigslist.org/view/d/marina-2013-honda-civic-for-silly-cheap/3et8A7uUaYJUdzdjEeq8uv",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 1900
   },
   {
     "id": "COPART-75526366",
@@ -1004,6 +1051,7 @@
     "buy_it_now": 3900,
     "current_bid": 500,
     "sale_date": "2026-12-08T12:00:00-08:00",
+    "max_bid": 5450,
     "transport_buffer": 500,
     "fmv": 10900,
     "url": "https://www.copart.com/lot/75526366",
@@ -1024,6 +1072,7 @@
     "buy_it_now": 1550,
     "current_bid": 250,
     "sale_date": null,
+    "max_bid": 2500,
     "transport_buffer": 500,
     "fmv": 5000,
     "url": "https://www.copart.com/lot/76088796"
@@ -1040,14 +1089,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 3500,
-    "buy_it_now": null,
+    "buy_it_now": 3500,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 8500,
     "url": "https://www.autotrader.com/cars-for-sale/vehicle/796435410",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 4250
   },
   {
     "id": "CL-8001805446",
@@ -1061,14 +1111,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 750,
-    "buy_it_now": null,
+    "buy_it_now": 750,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 1800,
     "url": "https://www.craigslist.org/view/d/vacaville-rl-250-suzuki-trials-bike/gJZPXbmFEvMZQKb2qQnehd",
-    "found": "2026-12-01"
+    "found": "2026-12-01",
+    "max_bid": 900
   },
   {
     "id": "AT-796169924",
@@ -1082,14 +1133,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 2000,
-    "buy_it_now": null,
+    "buy_it_now": 2000,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 4800,
     "url": "https://www.autotrader.com/cars-for-sale/vehicledetails.xhtml?listingId=796169924",
-    "found": "2026-12-01"
+    "found": "2026-12-01",
+    "max_bid": 2400
   },
   {
     "id": "COPART-72048356",
@@ -1106,6 +1158,7 @@
     "buy_it_now": 3900,
     "current_bid": 575,
     "sale_date": "2026-12-08T12:00:00-08:00",
+    "max_bid": 5278,
     "transport_buffer": 500,
     "fmv": 10557,
     "url": "https://www.copart.com/lot/72048356",
@@ -1123,14 +1176,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 850,
-    "buy_it_now": null,
+    "buy_it_now": 850,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 2000,
     "url": "https://www.craigslist.org/view/d/sausalito-1983-yamaha-seca-xj900-fast/6vt66PDRFvQwKwNTagWRg7",
-    "found": "2026-12-02"
+    "found": "2026-12-02",
+    "max_bid": 1000
   },
   {
     "id": "FBMP-1117634274075158",
@@ -1144,14 +1198,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1500,
-    "buy_it_now": null,
+    "buy_it_now": 1500,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 3500,
     "url": "https://www.facebook.com/marketplace/item/1117634274075158",
-    "found": "2026-12-02"
+    "found": "2026-12-02",
+    "max_bid": 1750
   },
   {
     "id": "CL-8010488223",
@@ -1165,14 +1220,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1800,
-    "buy_it_now": null,
+    "buy_it_now": 1800,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 4200,
     "url": "https://www.craigslist.org/view/d/oakland-2010-nissan-altima/jdbGxNt4SU8txC9pbx8Pm6",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 2100
   },
   {
     "id": "CL-8010299652",
@@ -1186,14 +1242,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1800,
-    "buy_it_now": null,
+    "buy_it_now": 1800,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 4200,
     "url": "https://www.craigslist.org/view/d/palermo-car-for-sale/7xAf2vE3uzefb47v7pdh9q",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 2100
   },
   {
     "id": "COPART-71074666",
@@ -1210,6 +1267,7 @@
     "buy_it_now": 3600,
     "current_bid": 400,
     "sale_date": "2026-12-08T11:00:00-08:00",
+    "max_bid": 4750,
     "transport_buffer": 500,
     "fmv": 9500,
     "url": "https://www.copart.com/lot/71074666",
@@ -1227,14 +1285,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1950,
-    "buy_it_now": null,
+    "buy_it_now": 1950,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 4500,
     "url": "https://www.craigslist.org/view/d/san-jose-2007-chevrolet-colorado/ghsKWpxsoiXYBs21oRJ4nv",
-    "found": "2026-12-06"
+    "found": "2026-12-06",
+    "max_bid": 2250
   },
   {
     "id": "COPART-79241836",
@@ -1251,6 +1310,7 @@
     "buy_it_now": 834,
     "current_bid": 0,
     "sale_date": "2026-12-08T12:00:00-08:00",
+    "max_bid": 1538,
     "transport_buffer": 500,
     "fmv": 3075,
     "url": "https://www.copart.com/lot/79241836",
@@ -1268,14 +1328,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 999,
-    "buy_it_now": null,
+    "buy_it_now": 999,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 2300,
     "url": "https://www.craigslist.org/view/d/san-jose-1999-toyota-camry-le-clean/8M2GGRgadtusFWdFFPm91e",
-    "found": "2026-12-05"
+    "found": "2026-12-05",
+    "max_bid": 1150
   },
   {
     "id": "GOVDEALS-30240-314",
@@ -1292,6 +1353,7 @@
     "buy_it_now": null,
     "current_bid": 3050.0,
     "sale_date": "2026-12-07T18:30:00-08:00",
+    "max_bid": 4500,
     "fees_est": 381.25,
     "transport_buffer": 500,
     "fmv": 9000,
@@ -1315,6 +1377,7 @@
     "buy_it_now": 1700,
     "current_bid": 0,
     "sale_date": "2026-12-08T11:00:00-08:00",
+    "max_bid": 2500,
     "transport_buffer": 500,
     "fmv": 5000,
     "url": "https://www.copart.com/lot/47474466",
@@ -1332,14 +1395,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1100,
-    "buy_it_now": null,
+    "buy_it_now": 1100,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 2500,
     "url": "https://www.facebook.com/marketplace/item/1086532001045493",
-    "found": "2026-12-02"
+    "found": "2026-12-02",
+    "max_bid": 1250
   },
   {
     "id": "FBMP-1867127841107138",
@@ -1353,14 +1417,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1500,
-    "buy_it_now": null,
+    "buy_it_now": 1500,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 3400,
     "url": "https://www.facebook.com/marketplace/item/1867127841107138",
-    "found": "2026-12-04"
+    "found": "2026-12-04",
+    "max_bid": 1700
   },
   {
     "id": "FBMP-1356033196607325",
@@ -1374,14 +1439,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 2000,
-    "buy_it_now": null,
+    "buy_it_now": 2000,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 4500,
     "url": "https://www.facebook.com/marketplace/item/1356033196607325",
-    "found": "2026-12-05"
+    "found": "2026-12-05",
+    "max_bid": 2250
   },
   {
     "id": "FBMP-1599993962149488",
@@ -1395,14 +1461,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 2000,
-    "buy_it_now": null,
+    "buy_it_now": 2000,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 4500,
     "url": "https://www.facebook.com/marketplace/item/1599993962149488",
-    "found": "2026-12-05"
+    "found": "2026-12-05",
+    "max_bid": 2250
   },
   {
     "id": "FBMP-1138951975573384",
@@ -1416,14 +1483,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1800,
-    "buy_it_now": null,
+    "buy_it_now": 1800,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 4000,
     "url": "https://www.facebook.com/marketplace/item/1138951975573384",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 2000
   },
   {
     "id": "CL-8010357099",
@@ -1437,14 +1505,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 2950,
-    "buy_it_now": null,
+    "buy_it_now": 2950,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 6500,
     "url": "https://www.craigslist.org/view/d/newark-2013-volvo-xc-60/uRrHkHLm5P3HNaTZJLsgyi",
-    "found": "2026-12-04"
+    "found": "2026-12-04",
+    "max_bid": 3250
   },
   {
     "id": "CL-8004916278",
@@ -1458,14 +1527,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1000,
-    "buy_it_now": null,
+    "buy_it_now": 1000,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 2200,
     "url": "https://www.craigslist.org/view/d/orangevale-1996-toyota-camry/jpzPxjej6wenWKzkpUzhsj",
-    "found": "2026-12-02"
+    "found": "2026-12-02",
+    "max_bid": 1100
   },
   {
     "id": "CL-8010332787",
@@ -1479,14 +1549,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 2000,
-    "buy_it_now": null,
+    "buy_it_now": 2000,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 4400,
     "url": "https://www.craigslist.org/view/d/sacramento-2011-mini-cooper/vvedT6QHeHu8R5TRNenW1i",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 2200
   },
   {
     "id": "CL-8007823551",
@@ -1500,14 +1571,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 2000,
-    "buy_it_now": null,
+    "buy_it_now": 2000,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 4400,
     "url": "https://www.craigslist.org/view/d/patterson-2013-hyundai-elantra/kHMvNeijSTSDWiBbTofk2y",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 2200
   },
   {
     "id": "COPART-77441466",
@@ -1524,6 +1596,7 @@
     "buy_it_now": 1785,
     "current_bid": 0,
     "sale_date": null,
+    "max_bid": 2500,
     "transport_buffer": 500,
     "fmv": 5000,
     "url": "https://www.copart.com/lot/77441466"
@@ -1540,14 +1613,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1600,
-    "buy_it_now": null,
+    "buy_it_now": 1600,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 3500,
     "url": "https://www.facebook.com/marketplace/item/1466210578173770",
-    "found": "2026-12-04"
+    "found": "2026-12-04",
+    "max_bid": 1750
   },
   {
     "id": "FBMP-1034062532289728",
@@ -1561,14 +1635,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1200,
-    "buy_it_now": null,
+    "buy_it_now": 1200,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 2600,
     "url": "https://www.facebook.com/marketplace/item/1034062532289728",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 1300
   },
   {
     "id": "CL-8010000315",
@@ -1582,14 +1657,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 5100,
-    "buy_it_now": null,
+    "buy_it_now": 5100,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 11000,
     "url": "https://www.craigslist.org/view/d/discovery-bay-2009-ford-f150-fx4/59X3oxRrQusrdpRmx9T12x",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 5500
   },
   {
     "id": "CL-8010462801",
@@ -1603,14 +1679,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1300,
-    "buy_it_now": null,
+    "buy_it_now": 1300,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 2800,
     "url": "https://www.craigslist.org/view/d/north-highlands-clean-honda-accord-good/825dfhmtYRtYpcvkvcHGJn",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 1400
   },
   {
     "id": "CL-8010578907",
@@ -1624,14 +1701,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1950,
-    "buy_it_now": null,
+    "buy_it_now": 1950,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 4200,
     "url": "https://www.craigslist.org/view/d/chico-2008-subaru-outback-awd/gGYp84PTEq3RacGYLhFpfE",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 2100
   },
   {
     "id": "FBMP-3069185736813228",
@@ -1645,14 +1723,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1400,
-    "buy_it_now": null,
+    "buy_it_now": 1400,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 3000,
     "url": "https://www.facebook.com/marketplace/item/3069185736813228",
-    "found": "2026-12-04"
+    "found": "2026-12-04",
+    "max_bid": 1500
   },
   {
     "id": "CL-8007331224",
@@ -1666,14 +1745,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 2100,
-    "buy_it_now": null,
+    "buy_it_now": 2100,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 4500,
     "url": "https://www.craigslist.org/view/8007331224",
-    "found": "2026-12-01"
+    "found": "2026-12-01",
+    "max_bid": 2250
   },
   {
     "id": "CL-8009661288",
@@ -1687,14 +1767,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1400,
-    "buy_it_now": null,
+    "buy_it_now": 1400,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 3000,
     "url": "https://www.craigslist.org/view/d/sacramento-2011-ford-fusion-se/wTvC4gemkb2dSVioHS9B4z",
-    "found": "2026-12-02"
+    "found": "2026-12-02",
+    "max_bid": 1500
   },
   {
     "id": "FBMP-1190113160656566",
@@ -1708,14 +1789,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1800,
-    "buy_it_now": null,
+    "buy_it_now": 1800,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 3800,
     "url": "https://www.facebook.com/marketplace/item/1190113160656566",
-    "found": "2026-12-04"
+    "found": "2026-12-04",
+    "max_bid": 1900
   },
   {
     "id": "CL-7993485465",
@@ -1729,14 +1811,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1800,
-    "buy_it_now": null,
+    "buy_it_now": 1800,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 3800,
     "url": "https://www.craigslist.org/view/7993485465",
-    "found": "2026-12-01"
+    "found": "2026-12-01",
+    "max_bid": 1900
   },
   {
     "id": "GOVDEALS-30240-351",
@@ -1753,6 +1836,7 @@
     "buy_it_now": null,
     "current_bid": 4200.0,
     "sale_date": "2026-12-07T18:30:00-08:00",
+    "max_bid": 5500,
     "fees_est": 525.0,
     "transport_buffer": 500,
     "fmv": 11000,
@@ -1773,14 +1857,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1900,
-    "buy_it_now": null,
+    "buy_it_now": 1900,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 4000,
     "url": "https://www.facebook.com/marketplace/item/2124185438469300",
-    "found": "2026-12-02"
+    "found": "2026-12-02",
+    "max_bid": 2000
   },
   {
     "id": "FBMP-2204847813438013",
@@ -1794,14 +1879,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 2000,
-    "buy_it_now": null,
+    "buy_it_now": 2000,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 4200,
     "url": "https://www.facebook.com/marketplace/item/2204847813438013",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 2100
   },
   {
     "id": "CL-8010084192",
@@ -1815,14 +1901,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 2000,
-    "buy_it_now": null,
+    "buy_it_now": 2000,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 4200,
     "url": "https://www.craigslist.org/view/d/sacramento-2015-ford-focus/15LHH3xev6AjxSSmL65oS2",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 2100
   },
   {
     "id": "FBMP-1118954413847946",
@@ -1836,14 +1923,15 @@
     "title": "Clean",
     "damage": "",
     "price": 2875,
-    "buy_it_now": null,
+    "buy_it_now": 2875,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 6000,
     "url": "https://www.facebook.com/marketplace/item/1118954413847946",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 3000
   },
   {
     "id": "CL-8011578726",
@@ -1857,14 +1945,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 2400,
-    "buy_it_now": null,
+    "buy_it_now": 2400,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 5000,
     "url": "https://www.craigslist.org/view/d/sacramento-2008-chrysler-300-touring/8mYhzcFf8co26qPWvKwzxv",
-    "found": "2026-12-06"
+    "found": "2026-12-06",
+    "max_bid": 2500
   },
   {
     "id": "FBMP-1468173265470993",
@@ -1878,14 +1967,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 2500,
-    "buy_it_now": null,
+    "buy_it_now": 2500,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 5200,
     "url": "https://www.facebook.com/marketplace/item/1468173265470993",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 2600
   },
   {
     "id": "CL-8010338364",
@@ -1899,14 +1989,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 2500,
-    "buy_it_now": null,
+    "buy_it_now": 2500,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 5200,
     "url": "https://www.craigslist.org/view/d/livermore-2012-dodge-grand-caravan/cVXUtPfMDK6qLEXrFkWt5r",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 2600
   },
   {
     "id": "AT-795503755",
@@ -1920,14 +2011,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 2500,
-    "buy_it_now": null,
+    "buy_it_now": 2500,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 5200,
     "url": "https://www.autotrader.com/cars-for-sale/vehicle/795503755",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 2600
   },
   {
     "id": "CL-8008182645",
@@ -1941,14 +2033,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 2600,
-    "buy_it_now": null,
+    "buy_it_now": 2600,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 5400,
     "url": "https://www.craigslist.org/view/d/tracy-2013-lincoln-mkz/byuZd6ByVT8tHZB5wLiPH4",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 2700
   },
   {
     "id": "CL-8008313298",
@@ -1962,14 +2055,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 2800,
-    "buy_it_now": null,
+    "buy_it_now": 2800,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 5800,
     "url": "https://www.craigslist.org/view/d/ripon-2010-toyota-camry-25l/hmW1sMt3TK8MH1G1qp2v4D",
-    "found": "2026-12-01"
+    "found": "2026-12-01",
+    "max_bid": 2900
   },
   {
     "id": "AT-785455397",
@@ -1983,14 +2077,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 3000,
-    "buy_it_now": null,
+    "buy_it_now": 3000,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 6200,
     "url": "https://www.autotrader.com/cars-for-sale/vehicle/785455397",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 3100
   },
   {
     "id": "COPART-75235926",
@@ -2007,6 +2102,7 @@
     "buy_it_now": 4100,
     "current_bid": 1450,
     "sale_date": "2026-12-07T18:00:00-08:00",
+    "max_bid": 4750,
     "transport_buffer": 500,
     "fmv": 9500,
     "url": "https://www.copart.com/lot/75235926",
@@ -2024,14 +2120,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 3100,
-    "buy_it_now": null,
+    "buy_it_now": 3100,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 6400,
     "url": "https://www.craigslist.org/view/d/turlock-2014-subaru-outback-awd/uZtphLBFD4xtcagyBfREj2",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 3200
   },
   {
     "id": "AT-797028653",
@@ -2045,14 +2142,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1600,
-    "buy_it_now": null,
+    "buy_it_now": 1600,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 3300,
     "url": "https://www.autotrader.com/cars-for-sale/vehicle/797028653",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 1650
   },
   {
     "id": "CL-8010526638",
@@ -2066,14 +2164,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1999,
-    "buy_it_now": null,
+    "buy_it_now": 1999,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 4100,
     "url": "https://www.craigslist.org/view/d/modesto-2012-dodge-grand-caravan-clean/vvYMQAuSVdsRAAVEL65mzf",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 2050
   },
   {
     "id": "COPART-73804286",
@@ -2090,6 +2189,7 @@
     "buy_it_now": 3650,
     "current_bid": 525,
     "sale_date": "2026-12-08T12:00:00-08:00",
+    "max_bid": 4250,
     "transport_buffer": 500,
     "fmv": 8500,
     "url": "https://www.copart.com/lot/73804286",
@@ -2110,6 +2210,7 @@
     "buy_it_now": 1700,
     "current_bid": 550,
     "sale_date": null,
+    "max_bid": 2250,
     "transport_buffer": 500,
     "fmv": 4500,
     "url": "https://www.copart.com/lot/70374966"
@@ -2126,14 +2227,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 4200,
-    "buy_it_now": null,
+    "buy_it_now": 4200,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 8500,
     "url": "https://www.craigslist.org/view/d/chico-2012-gmc-acadia-awd-v6/uTe2kYyauZq855X7NcaiGY",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 4250
   },
   {
     "id": "FBMP-1517150976979338",
@@ -2147,14 +2249,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 2900,
-    "buy_it_now": null,
+    "buy_it_now": 2900,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 5800,
     "url": "https://www.facebook.com/marketplace/item/1517150976979338",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 2900
   },
   {
     "id": "FBMP-1483713273607720",
@@ -2168,14 +2271,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 3000,
-    "buy_it_now": null,
+    "buy_it_now": 3000,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 6000,
     "url": "https://www.facebook.com/marketplace/item/1483713273607720",
-    "found": "2026-12-05"
+    "found": "2026-12-05",
+    "max_bid": 3000
   },
   {
     "id": "CL-8009718343",
@@ -2189,14 +2293,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 2000,
-    "buy_it_now": null,
+    "buy_it_now": 2000,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 4000,
     "url": "https://www.craigslist.org/view/d/riverbank-1976-honda-cb750-runs-and/dmsJ7FJUzXs1iZn9dpmkGv",
-    "found": "2026-12-01"
+    "found": "2026-12-01",
+    "max_bid": 2000
   },
   {
     "id": "CL-7995841878",
@@ -2210,14 +2315,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1000,
-    "buy_it_now": null,
+    "buy_it_now": 1000,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 2000,
     "url": "https://www.craigslist.org/view/7995841878",
-    "found": "2026-12-01"
+    "found": "2026-12-01",
+    "max_bid": 1000
   },
   {
     "id": "CL-8010075417",
@@ -2231,14 +2337,15 @@
     "title": "Clean",
     "damage": "",
     "price": 1750,
-    "buy_it_now": null,
+    "buy_it_now": 1750,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 3500,
     "url": "https://www.craigslist.org/view/d/manteca-ford-escape-limited-4x4/auEUTS9Bn5N1hbVVUa2PxS",
-    "found": "2026-12-02"
+    "found": "2026-12-02",
+    "max_bid": 1750
   },
   {
     "id": "CL-8009930385",
@@ -2252,14 +2359,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 1800,
-    "buy_it_now": null,
+    "buy_it_now": 1800,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 3600,
     "url": "https://www.craigslist.org/view/d/yuba-city-2004-ford-explorer/9EYM5CmuERjzfDs1AXALNy",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 1800
   },
   {
     "id": "CL-8010425718",
@@ -2273,14 +2381,15 @@
     "title": "Unknown",
     "damage": "",
     "price": 4500,
-    "buy_it_now": null,
+    "buy_it_now": 4500,
     "current_bid": null,
     "sale_date": null,
     "fees_est": 0,
     "transport_buffer": 0,
     "fmv": 9000,
     "url": "https://www.craigslist.org/view/d/roseville-2009-chevy-silverado-extended/hwGXhAbRmDmHDywTWbHB2Y",
-    "found": "2026-12-03"
+    "found": "2026-12-03",
+    "max_bid": 4500
   },
   {
     "id": "COPART-78334506",
@@ -2297,6 +2406,7 @@
     "buy_it_now": 5000,
     "current_bid": 700,
     "sale_date": "2026-12-09T12:00:00-08:00",
+    "max_bid": 5479,
     "transport_buffer": 500,
     "fmv": 10958,
     "url": "https://www.copart.com/lot/78334506",
@@ -2317,6 +2427,7 @@
     "buy_it_now": 1925,
     "current_bid": 150,
     "sale_date": "2026-12-08T12:00:00-08:00",
+    "max_bid": 2379,
     "transport_buffer": 500,
     "fmv": 4758,
     "url": "https://www.copart.com/lot/74988866",
@@ -2337,6 +2448,7 @@
     "buy_it_now": 1683,
     "current_bid": 0,
     "sale_date": null,
+    "max_bid": 2100,
     "transport_buffer": 500,
     "fmv": 4200,
     "url": "https://www.copart.com/lot/77676926"
@@ -2356,6 +2468,7 @@
     "buy_it_now": 3500,
     "current_bid": 225,
     "sale_date": "2026-12-10T12:00:00-08:00",
+    "max_bid": 3750,
     "transport_buffer": 500,
     "fmv": 7500,
     "url": "https://www.copart.com/lot/59846056",
@@ -2376,6 +2489,7 @@
     "buy_it_now": 2200,
     "current_bid": 350,
     "sale_date": "2026-12-10T12:00:00-08:00",
+    "max_bid": 2400,
     "transport_buffer": 500,
     "fmv": 4800,
     "url": "https://www.copart.com/lot/56757536",
@@ -2396,6 +2510,7 @@
     "buy_it_now": 3450,
     "current_bid": 625,
     "sale_date": null,
+    "max_bid": 3450,
     "transport_buffer": 500,
     "fmv": 6900,
     "url": "https://www.copart.com/lot/76882906"
@@ -2415,6 +2530,7 @@
     "buy_it_now": 1800,
     "current_bid": 0,
     "sale_date": "2026-12-08T12:00:00-08:00",
+    "max_bid": 2000,
     "transport_buffer": 500,
     "fmv": 4000,
     "url": "https://www.copart.com/lot/76590866",
@@ -2435,6 +2551,7 @@
     "buy_it_now": 2100,
     "current_bid": 375,
     "sale_date": "2026-12-08T12:00:00-08:00",
+    "max_bid": 2250,
     "transport_buffer": 500,
     "fmv": 4500,
     "url": "https://www.copart.com/lot/57949926",
@@ -2455,6 +2572,7 @@
     "buy_it_now": 2300,
     "current_bid": 0,
     "sale_date": null,
+    "max_bid": 2300,
     "transport_buffer": 500,
     "fmv": 4600,
     "url": "https://www.copart.com/lot/78715666"
@@ -2474,6 +2592,7 @@
     "buy_it_now": 1950,
     "current_bid": 0,
     "sale_date": null,
+    "max_bid": 2000,
     "transport_buffer": 500,
     "fmv": 4000,
     "url": "https://www.copart.com/lot/78270626"
@@ -2493,6 +2612,7 @@
     "buy_it_now": 550,
     "current_bid": 0,
     "sale_date": "2026-12-08T11:00:00-08:00",
+    "max_bid": 550,
     "transport_buffer": 500,
     "fmv": 1100,
     "url": "https://www.copart.com/lot/74665816",
