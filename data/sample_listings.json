@@ -2392,6 +2392,28 @@
     "max_bid": null
   },
   {
+    "id": "CL-8011768260",
+    "source": "Craigslist",
+    "state": "CA",
+    "city": "San Francisco",
+    "year": 2000,
+    "make": "Dodge",
+    "model": "Grand Caravan SE",
+    "miles": 119500,
+    "title": "Unknown",
+    "damage": "",
+    "price": 1500,
+    "buy_it_now": 1500,
+    "current_bid": null,
+    "sale_date": null,
+    "fees_est": 0,
+    "transport_buffer": 0,
+    "fmv": 3000,
+    "url": "https://www.craigslist.org/view/d/san-francisco-2000-dodge-caravan-se/wrhuS4vafShRX69BQHER9Q",
+    "found": "2026-12-06",
+    "max_bid": null
+  },
+  {
     "id": "COPART-78334506",
     "source": "Copart",
     "state": "CA",
