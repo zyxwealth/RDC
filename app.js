@@ -51,6 +51,37 @@ function passesFilters(item, f){
     if (!d.includes('normal wear')) return false;
   }
 
+  // Watch-standard gates (Alex, Dec 6, 2026)
+  if (f.newer12){
+    const minYear = new Date().getFullYear() - 12;
+    if (!item.year || item.year < minYear) return false;
+  }
+  if (f.under100k){
+    if (item.miles === null || item.miles === undefined || item.miles >= 100000) return false;
+  }
+  if (f.bin50){
+    if (item.buy_it_now === null || item.buy_it_now === undefined) return false;
+    if (!item.fmv || item.buy_it_now > 0.5 * item.fmv) return false;
+  }
+  if (f.bid25){
+    if (item.current_bid === null || item.current_bid === undefined) return false;
+    if (!item.fmv || item.current_bid > 0.25 * item.fmv) return false;
+    const ends = item.sale_date || item.ends_at;
+    if (!ends) return false;
+    const hrs = (new Date(ends) - new Date()) / 36e5;
+    if (Number.isNaN(hrs) || hrs < 0 || hrs >= 24) return false;
+  }
+  if (f.premiumLowMiles){
+    const flag = item.premium_low_miles !== undefined ? item.premium_low_miles
+      : (item.miles !== null && item.miles !== undefined && item.miles <= 50000);
+    if (!flag) return false;
+  }
+  if (f.premiumNew){
+    const flag = item.premium_new !== undefined ? item.premium_new
+      : (item.year && item.year >= new Date().getFullYear() - 5);
+    if (!flag) return false;
+  }
+
   if (f.priceMax && item.price > f.priceMax) return false;
   if (f.milesMax && item.miles > f.milesMax) return false;
   if (!textMatch(item, f.q)) return false;
@@ -96,6 +127,12 @@ function render(items, f){
     if (it.current_bid != null) priceBits.push(`<span class="pill">Current bid: ${money(it.current_bid)}</span>`);
     const endsTxt = fmtEnds(it.sale_date || it.ends_at);
     if (endsTxt) priceBits.push(`<span class="pill">Auction ends: ${endsTxt}</span>`);
+    const premLow = it.premium_low_miles !== undefined ? it.premium_low_miles
+      : (it.miles !== null && it.miles !== undefined && it.miles <= 50000);
+    const premNew = it.premium_new !== undefined ? it.premium_new
+      : (it.year && it.year >= new Date().getFullYear() - 5);
+    if (premLow) priceBits.push(`<span class="pill">⭐ Premium · ≤50k mi</span>`);
+    if (premNew) priceBits.push(`<span class="pill">⭐ Premium · late model</span>`);
 
     const el = document.createElement('div');
     el.className = 'card';
@@ -150,8 +187,14 @@ function getFilters(){
   const cleanTitleOnly = document.getElementById('cleanTitleOnly').checked;
   const normalWearOnly = document.getElementById('normalWearOnly').checked;
   const includeFeesAndTransport = document.getElementById('includeFeesAndTransport').checked;
+  const newer12 = document.getElementById('newer12').checked;
+  const under100k = document.getElementById('under100k').checked;
+  const bin50 = document.getElementById('bin50').checked;
+  const bid25 = document.getElementById('bid25').checked;
+  const premiumLowMiles = document.getElementById('premiumLowMiles').checked;
+  const premiumNew = document.getElementById('premiumNew').checked;
 
-  return {source, state, dealMax, priceMax, milesMax, q, cleanTitleOnly, normalWearOnly, includeFeesAndTransport};
+  return {source, state, dealMax, priceMax, milesMax, q, cleanTitleOnly, normalWearOnly, includeFeesAndTransport, newer12, under100k, bin50, bid25, premiumLowMiles, premiumNew};
 }
 
 function reset(){
@@ -164,6 +207,12 @@ function reset(){
   document.getElementById('cleanTitleOnly').checked = true;
   document.getElementById('normalWearOnly').checked = true;
   document.getElementById('includeFeesAndTransport').checked = true;
+  document.getElementById('newer12').checked = true;
+  document.getElementById('under100k').checked = true;
+  document.getElementById('bin50').checked = false;
+  document.getElementById('bid25').checked = false;
+  document.getElementById('premiumLowMiles').checked = false;
+  document.getElementById('premiumNew').checked = false;
 }
 
 async function main(){
@@ -171,7 +220,7 @@ async function main(){
   const f = getFilters();
   render(items, f);
 
-  const controls = ['source','state','dealMax','priceMax','milesMax','q','cleanTitleOnly','normalWearOnly','includeFeesAndTransport'];
+  const controls = ['source','state','dealMax','priceMax','milesMax','q','cleanTitleOnly','normalWearOnly','includeFeesAndTransport','newer12','under100k','bin50','bid25','premiumLowMiles','premiumNew'];
   controls.forEach(id => {
     document.getElementById(id).addEventListener('input', () => render(items, getFilters()));
     document.getElementById(id).addEventListener('change', () => render(items, getFilters()));
