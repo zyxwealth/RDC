@@ -421,5 +421,27 @@
   "url": "https://www.copart.com/lot/48238146",
   "premium_low_miles": false,
   "premium_new": false
+ },
+ {
+  "id": "COPART-77636306",
+  "source": "Copart",
+  "state": "TX",
+  "city": "McAllen",
+  "year": 2017,
+  "make": "Chevrolet",
+  "model": "Silverado K1500 LT",
+  "miles": 187008,
+  "title": "Clean",
+  "damage": "Minor Dents/Scratches",
+  "price": 11975,
+  "buy_it_now": 11975,
+  "current_bid": 1550,
+  "sale_date": "2026-12-09T10:00:00-08:00",
+  "max_bid": 6584,
+  "transport_buffer": 2438,
+  "fmv": 19361,
+  "url": "https://www.copart.com/lot/77636306",
+  "premium_low_miles": false,
+  "premium_new": false
  }
 ]
