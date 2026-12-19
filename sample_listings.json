@@ -389,28 +389,6 @@
   "premium_new": false
  },
  {
-  "id": "COPART-78399856",
-  "source": "Copart",
-  "state": "AZ",
-  "city": "Phoenix",
-  "year": 2017,
-  "make": "Audi",
-  "model": "A4 Premium",
-  "miles": 75542,
-  "title": "Clean",
-  "damage": "Normal Wear",
-  "price": 1650,
-  "buy_it_now": null,
-  "current_bid": 1650,
-  "sale_date": null,
-  "max_bid": 12890,
-  "transport_buffer": 1000,
-  "fmv": 30360,
-  "url": "https://www.copart.com/lot/78399856",
-  "premium_low_miles": false,
-  "premium_new": false
- },
- {
   "id": "COPART-78398456",
   "source": "Copart",
   "state": "AZ",
