@@ -1,3 +1,92 @@
+/* ============================================================
+   Ride / Die voting (v1, Dec 18, 2026)
+   Every listing gets a Ride button ("I want this one") and a Die
+   button ("this listing should go"). A tap opens a tiny inline
+   confirm, then hands the vote to the intake inbox by email.
+   The site NEVER shows vote counts or any voting rules.
+   ------------------------------------------------------------
+   OWNER MODE: open the page as  ?owner=<code>  and your taps are
+   marked OWNER in the subject line (an owner Die is an approved
+   kill — no vote count needed). Set the private code here:
+   ============================================================ */
+// Owner code set Dec 18, 2026 (Alex can change it anytime; v1 convenience flag, Penny confirms owner kills with Alex)
+const RDC_OWNER_CODE = 'appleby209';
+const RDC_INTAKE_EMAIL = 'penny-love@muse.ai';
+
+const RDC_IS_OWNER = new URLSearchParams(location.search).get('owner') === RDC_OWNER_CODE;
+
+function rdcVoterToken(){
+  let t = localStorage.getItem('rdc_voter_token');
+  if (!t){
+    t = 'v' + Math.random().toString(36).slice(2) + Date.now().toString(36);
+    localStorage.setItem('rdc_voter_token', t);
+  }
+  return t;
+}
+
+function rdcMyVotes(){
+  try { return JSON.parse(localStorage.getItem('rdc_my_votes') || '{}'); }
+  catch { return {}; }
+}
+
+function rdcSendVote(it, kind, note){
+  const verb = kind === 'ride' ? 'RIDE' : 'DIE';
+  const subject = verb + (RDC_IS_OWNER ? ' OWNER' : '') + ' ' + it.id;
+  const lines = [
+    `${it.year} ${it.make} ${it.model} ${it.trim || ''} — ${it.city}, ${it.state} (${it.source})`,
+    `Listing: ${it.id}`,
+    `Lot page: ${it.url || ''}`,
+  ];
+  if (note) lines.push((kind === 'ride' ? 'Contact: ' : 'Reason: ') + note);
+  lines.push(`Voter: ${rdcVoterToken()}`);
+  const href = `mailto:${RDC_INTAKE_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
+  window.location.href = href;
+  const mine = rdcMyVotes();
+  mine[it.id] = kind;
+  localStorage.setItem('rdc_my_votes', JSON.stringify(mine));
+}
+
+function setupVoteBox(box, it){
+  if (rdcMyVotes()[it.id]){
+    box.innerHTML = '<div class="rd-thanks">Thanks — noted.</div>';
+    return;
+  }
+  box.innerHTML = `
+    <div class="rd-row">
+      <button type="button" class="btn rd-ride">🏁 Ride</button>
+      <button type="button" class="btn rd-die">💀 Die</button>
+    </div>
+    <div class="rd-panel" hidden>
+      <div class="rd-prompt"></div>
+      <input type="text" class="rd-note" />
+      <div class="rd-row">
+        <button type="button" class="btn rd-send">Send</button>
+        <button type="button" class="btn rd-cancel">Cancel</button>
+      </div>
+    </div>`;
+  let kind = null;
+  const panel = box.querySelector('.rd-panel');
+  const prompt = box.querySelector('.rd-prompt');
+  const note = box.querySelector('.rd-note');
+  const openPanel = (k) => {
+    kind = k;
+    prompt.textContent = k === 'ride'
+      ? 'Want this one? Add how to reach you (optional):'
+      : 'This one should go? Tell us why (optional):';
+    note.placeholder = k === 'ride' ? 'Name / phone / email (optional)' : 'Reason (optional)';
+    panel.hidden = false;
+    note.focus();
+  };
+  box.querySelector('.rd-ride').addEventListener('click', () => openPanel('ride'));
+  box.querySelector('.rd-die').addEventListener('click', () => openPanel('die'));
+  box.querySelector('.rd-cancel').addEventListener('click', () => { panel.hidden = true; });
+  box.querySelector('.rd-send').addEventListener('click', () => {
+    if (!kind) return;
+    rdcSendVote(it, kind, note.value.trim());
+    box.innerHTML = '<div class="rd-thanks">Thanks — noted.</div>';
+  });
+}
+
 async function loadData(){
   const res = await fetch('./data/sample_listings.json', {cache:'no-store'});
   return await res.json();
@@ -170,9 +259,11 @@ function render(items, f){
         </div>
 
         <a class="btn" href="${it.url}" target="_blank" rel="noreferrer">Open lot</a>
+        <div class="rd-vote"></div>
       </div>
     `;
     cards.appendChild(el);
+    setupVoteBox(el.querySelector('.rd-vote'), it);
   }
 }
 
