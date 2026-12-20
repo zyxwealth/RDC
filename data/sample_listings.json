@@ -109,6 +109,7 @@
   "transport_buffer": 1000,
   "fmv": 25688,
   "url": "https://www.copart.com/lot/77489176",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/ad312acf7652438790795de1c5e04987_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -131,6 +132,7 @@
   "transport_buffer": 1000,
   "fmv": 21000,
   "url": "https://www.copart.com/lot/78399746",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/6ad092410a534988b1071df3d86db4ec_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -366,31 +368,6 @@
   "premium_new": false
  },
  {
-  "id": "GOVDEALS-26468-898",
-  "source": "GovDeals",
-  "state": "CA",
-  "city": "Sacramento",
-  "year": 2013,
-  "make": "Ford",
-  "model": "Escape SEL",
-  "miles": 66000,
-  "title": "Clean",
-  "damage": "Runs/Drives, smogged, clean title, minor wear only",
-  "price": 400,
-  "buy_it_now": null,
-  "current_bid": 400,
-  "sale_date": "2026-12-19T20:05:00-08:00",
-  "max_bid": 2888,
-  "fees_est": 50.0,
-  "transport_buffer": 250,
-  "fmv": 7000,
-  "url": "https://www.govdeals.com/en/asset/898/26468",
-  "ends_at": "2026-12-19T20:05:00-08:00",
-  "reserve": "reduced",
-  "premium_low_miles": false,
-  "premium_new": false
- },
- {
   "id": "COPART-78398456",
   "source": "Copart",
   "state": "AZ",
@@ -431,6 +408,7 @@
   "transport_buffer": 875,
   "fmv": 11000,
   "url": "https://www.copart.com/lot/74317406",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/d456202d26c74d61ad3835ddcad007c4_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -453,6 +431,7 @@
   "transport_buffer": 3625,
   "fmv": 36031,
   "url": "https://www.copart.com/lot/52288956",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0526/55cb3059f4164a5dab97264951a14b46_ful.jpg",
   "premium_low_miles": true,
   "premium_new": true
  },
@@ -475,6 +454,7 @@
   "transport_buffer": 1000,
   "fmv": 10595,
   "url": "https://www.copart.com/lot/78398506",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/7bfc4da0816d43019ae06f11d59a9b05_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -520,6 +500,7 @@
   "transport_buffer": 2875,
   "fmv": 22074,
   "url": "https://www.copart.com/lot/77623636",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/ab8e485b40fb4b98a27d43b419b268bc_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -542,6 +523,7 @@
   "transport_buffer": 1000,
   "fmv": 22300,
   "url": "https://www.copart.com/lot/78399576",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/5e0f8c65f87f4cd29e6f55c53757e6fc_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -610,6 +592,7 @@
   "transport_buffer": 3625,
   "fmv": 132092,
   "url": "https://www.copart.com/lot/63390916",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0726/bb8a2f20429e4b97be7f1cb8da86a6c5_ful.jpg",
   "premium_low_miles": true,
   "premium_new": true
  },
@@ -654,6 +637,7 @@
   "transport_buffer": 3750,
   "fmv": 22901,
   "url": "https://www.copart.com/lot/66065206",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0826/e9bc9c6d4fc14f599dc0d34a2f9e9b53_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -676,6 +660,7 @@
   "transport_buffer": 3313,
   "fmv": 35112,
   "url": "https://www.copart.com/lot/58334866",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0626/b2e9ce6a4b3345b286acfde6006b2f59_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -698,6 +683,7 @@
   "transport_buffer": 3000,
   "fmv": 18000,
   "url": "https://www.copart.com/lot/72321776",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/eb58977ec77b433fa1f8248ad9f82e12_ful.jpg",
   "premium_low_miles": true,
   "premium_new": true
  },
@@ -743,6 +729,7 @@
   "transport_buffer": 2625,
   "fmv": 21000,
   "url": "https://www.copart.com/lot/73798076",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/05e8fc67dcdf4007bc9e56dc371e131a_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -765,6 +752,7 @@
   "transport_buffer": 2625,
   "fmv": 39889,
   "url": "https://www.copart.com/lot/53270636",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0526/1fbe535458934b0286a16d59f710cdd8_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -787,6 +775,7 @@
   "transport_buffer": 3625,
   "fmv": 38801,
   "url": "https://www.copart.com/lot/56222976",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0626/0ae192e50d3045f38eb566914775f492_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -832,6 +821,7 @@
   "transport_buffer": 2875,
   "fmv": 39889,
   "url": "https://www.copart.com/lot/70555196",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0926/07d618e0803d4f1f8524ce9a2fde01f9_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -854,6 +844,7 @@
   "transport_buffer": 1000,
   "fmv": 16500,
   "url": "https://www.copart.com/lot/79291086",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/59b8903586ce44f3a075000c67412921_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -876,6 +867,7 @@
   "transport_buffer": 538,
   "fmv": 15000,
   "url": "https://www.copart.com/lot/74219956",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/eb3ca594fe3f43658564438c7216ca93_ful.jpg",
   "premium_low_miles": false,
   "premium_new": true
  },
@@ -967,6 +959,7 @@
   "transport_buffer": 2812,
   "fmv": 28920,
   "url": "https://www.copart.com/lot/71508276",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/dedb2aac66494b96a4a19964909fa9ca_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -989,6 +982,7 @@
   "transport_buffer": 1313,
   "fmv": 8567,
   "url": "https://www.copart.com/lot/79771536",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/6b4a4e0954f1473fbb44d56c3a68e262_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -1011,6 +1005,7 @@
   "transport_buffer": 812,
   "fmv": 11000,
   "url": "https://www.copart.com/lot/79235556",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/b6fa04072db84ee59b9fecfe7bea3082_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -1056,6 +1051,7 @@
   "transport_buffer": 812,
   "fmv": 8964,
   "url": "https://www.copart.com/lot/79235166",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/f9d1d491d0524191a350f384e531d06d_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -1101,6 +1097,7 @@
   "transport_buffer": 687,
   "fmv": 7300,
   "url": "https://www.copart.com/lot/79233756",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/3128fd493440440690085f7ed254b7b3_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -1123,6 +1120,7 @@
   "transport_buffer": 1000,
   "fmv": 6245,
   "url": "https://www.copart.com/lot/78445276",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/f83834d39cf14e5daa460363d6efc38b_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -1191,6 +1189,7 @@
   "transport_buffer": 650,
   "fmv": 6458,
   "url": "https://www.copart.com/lot/76377196",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/1b7653f775a645f8898b6c08d99e3d4d_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -1258,6 +1257,7 @@
   "transport_buffer": 4000,
   "fmv": 19850,
   "url": "https://www.copart.com/lot/68699906",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0926/361379e988c440df80b6f7f113373099_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -1326,6 +1326,7 @@
   "transport_buffer": 3375,
   "fmv": 21000,
   "url": "https://www.copart.com/lot/72428406",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/30c5a33ae6204e6fa73d953c1e810ab7_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -1371,6 +1372,7 @@
   "transport_buffer": 3438,
   "fmv": 40000,
   "url": "https://www.copart.com/lot/77291756",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/ffc568a01e8143b69f027c0224375f8c_ful.jpg",
   "premium_low_miles": true,
   "premium_new": true
  },
@@ -1393,6 +1395,7 @@
   "transport_buffer": 2500,
   "fmv": 24850,
   "url": "https://www.copart.com/lot/62620806",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0726/7acbb304e9264c3d8321727e751fa91d_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -1415,6 +1418,7 @@
   "transport_buffer": 2000,
   "fmv": 9500,
   "url": "https://www.copart.com/lot/72439656",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/922e8b5471324d3c8cd2cc61ab1b3a1e_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -1437,6 +1441,7 @@
   "transport_buffer": 3625,
   "fmv": 15209,
   "url": "https://www.copart.com/lot/58943306",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0626/b15d166ab1d94fef88e8758fc0ab68a5_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -1459,6 +1464,7 @@
   "transport_buffer": 875,
   "fmv": 10425,
   "url": "https://www.copart.com/lot/76676126",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/464bfa41d43648dbb49c064feede1a36_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -1528,6 +1534,7 @@
   "transport_buffer": 913,
   "fmv": 10425,
   "url": "https://www.copart.com/lot/77674596",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/41a827feaa174b19a7e3384a38240ad3_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -1550,6 +1557,7 @@
   "transport_buffer": 3125,
   "fmv": 19000,
   "url": "https://www.copart.com/lot/62524956",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0826/0b182e4220e34d6ebd7087719496894a_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -1618,31 +1626,7 @@
   "transport_buffer": 3625,
   "fmv": 24091,
   "url": "https://www.copart.com/lot/61670266",
-  "premium_low_miles": false,
-  "premium_new": false
- },
- {
-  "id": "GOVDEALS-26468-908",
-  "source": "GovDeals",
-  "state": "CA",
-  "city": "Sacramento",
-  "year": 2011,
-  "make": "Volkswagen",
-  "model": "Jetta SE",
-  "miles": 140700,
-  "title": "Clean",
-  "damage": "Runs/Drives, smogged, clean title",
-  "price": 799,
-  "buy_it_now": null,
-  "current_bid": 799,
-  "sale_date": "2026-12-19T20:30:00-08:00",
-  "max_bid": 1777,
-  "fees_est": 99.88,
-  "transport_buffer": 250,
-  "fmv": 4500,
-  "url": "https://www.govdeals.com/en/asset/908/26468",
-  "ends_at": "2026-12-19T20:30:00-08:00",
-  "reserve": "reduced",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0726/97b6935a0a1d4d7aa46737e11c9ad89d_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -1665,6 +1649,7 @@
   "transport_buffer": 875,
   "fmv": 8700,
   "url": "https://www.copart.com/lot/78990166",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/eac33319c4c14dd090659b36ef778ccf_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -1687,6 +1672,7 @@
   "transport_buffer": 3625,
   "fmv": 14062,
   "url": "https://www.copart.com/lot/60842426",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0726/b118126e67f441ef89daa7a228c7f46e_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -1755,6 +1741,7 @@
   "transport_buffer": 3313,
   "fmv": 22115,
   "url": "https://www.copart.com/lot/62530036",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0826/283a07a5d954402aa6f8013a437815aa_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -1823,6 +1810,7 @@
   "transport_buffer": 3000,
   "fmv": 11220,
   "url": "https://www.copart.com/lot/79732476",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/1b0b4773ee4b41419736dff9d476a36b_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -1914,6 +1902,7 @@
   "transport_buffer": 2625,
   "fmv": 9360,
   "url": "https://www.copart.com/lot/80430606",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/4f03e1756a6a47d1a0dd1070b3b23880_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -2027,6 +2016,7 @@
   "transport_buffer": 2438,
   "fmv": 22589,
   "url": "https://www.copart.com/lot/70490666",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0926/65e70dfdddc542e7921d7cc838bfc59b_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -2049,6 +2039,7 @@
   "transport_buffer": 2500,
   "fmv": 34850,
   "url": "https://www.copart.com/lot/75502706",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/aa48e6591b0f4263af014baaf4cff8fc_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -2071,6 +2062,7 @@
   "transport_buffer": 3375,
   "fmv": 13950,
   "url": "https://www.copart.com/lot/68250346",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0926/8679be9494c64f85b6188769404be757_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -2093,6 +2085,7 @@
   "transport_buffer": 1000,
   "fmv": 4175,
   "url": "https://www.copart.com/lot/78445326",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/20563c3d91fb4904bd1cbbbde4e43be6_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -2115,6 +2108,7 @@
   "transport_buffer": 2375,
   "fmv": 21322,
   "url": "https://www.copart.com/lot/71325506",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0926/12f2e323e0bb45afbff26c02056d7162_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -2137,6 +2131,7 @@
   "transport_buffer": 913,
   "fmv": 9875,
   "url": "https://www.copart.com/lot/75287946",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/1de1d03e33114e5f8a12f8ed7b17ee3b_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -2274,6 +2269,7 @@
   "transport_buffer": 525,
   "fmv": 4958,
   "url": "https://www.copart.com/lot/76574326",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/15d269a5d67e4a789b3f998e20834239_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -2342,6 +2338,7 @@
   "transport_buffer": 813,
   "fmv": 6520,
   "url": "https://www.copart.com/lot/77796676",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/56bd08e4bcf947089d4274ed2b57ed69_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -2387,6 +2384,7 @@
   "transport_buffer": 2500,
   "fmv": 39850,
   "url": "https://www.copart.com/lot/74368956",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/83beee543d4a4d1c92bbec33e67cfb5e_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -2432,6 +2430,7 @@
   "transport_buffer": 3750,
   "fmv": 12089,
   "url": "https://www.copart.com/lot/63968866",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0826/665d5a4f93e84f6091e59e33d581411c_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -2454,6 +2453,7 @@
   "transport_buffer": 2375,
   "fmv": 15658,
   "url": "https://www.copart.com/lot/76725536",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/7123197f43b74385975fd4e4c98d16a5_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -2476,6 +2476,7 @@
   "transport_buffer": 3250,
   "fmv": 11460,
   "url": "https://www.copart.com/lot/80355926",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/b47d3682afb64ffdbdf31c157c7a469f_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -2614,6 +2615,7 @@
   "transport_buffer": 3313,
   "fmv": 18549,
   "url": "https://www.copart.com/lot/61625736",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0826/075e03fbb0d84ce08b87576ed1132994_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -2750,6 +2752,7 @@
   "transport_buffer": 3750,
   "fmv": 21875,
   "url": "https://www.copart.com/lot/70867366",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0926/8c1a934b523d4455a26c025eab3309cf_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -2795,6 +2798,7 @@
   "transport_buffer": 2375,
   "fmv": 22548,
   "url": "https://www.copart.com/lot/78083426",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/edf4b418bb2441d18633c6f7cf6dafb7_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -2817,6 +2821,7 @@
   "transport_buffer": 3750,
   "fmv": 11460,
   "url": "https://www.copart.com/lot/53735306",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0526/ee9fb64eed3f40dbbb0d03ad7f786697_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -2839,6 +2844,7 @@
   "transport_buffer": 3125,
   "fmv": 13200,
   "url": "https://www.copart.com/lot/76011626",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/880c2a72b50c4c8f9a2313394cc19546_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -2861,6 +2867,7 @@
   "transport_buffer": 875,
   "fmv": 11825,
   "url": "https://www.copart.com/lot/76451286",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/61d9e89926054f80a16df8d3ab9508f0_ful.jpg",
   "premium_low_miles": false,
   "premium_new": true
  },
@@ -2906,6 +2913,7 @@
   "transport_buffer": 3125,
   "fmv": 13845,
   "url": "https://www.copart.com/lot/75981276",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/091bade03f984559877e5b92a0ef25df_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -2928,6 +2936,7 @@
   "transport_buffer": 913,
   "fmv": 11825,
   "url": "https://www.copart.com/lot/77607976",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/9a48d266e1aa4242be9ef91cd6f6674d_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -2996,6 +3005,7 @@
   "transport_buffer": 2625,
   "fmv": 7910,
   "url": "https://www.copart.com/lot/61396426",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0826/12dc0d558c6d4032ad1c2a614817eef7_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -3041,6 +3051,7 @@
   "transport_buffer": 3188,
   "fmv": 13200,
   "url": "https://www.copart.com/lot/70526516",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0926/c8b08c9332564b1e97d2f2a46cc40e42_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -3108,6 +3119,7 @@
   "transport_buffer": 3188,
   "fmv": 13845,
   "url": "https://www.copart.com/lot/51699765",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0425/f5980221770f45d0a162bff7e558ece2_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -3131,31 +3143,6 @@
   "fmv": 58470,
   "url": "https://www.copart.com/lot/80034896",
   "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/c2afd647cc914569a1ee846ba91d3950_ful.jpg",
-  "premium_low_miles": false,
-  "premium_new": false
- },
- {
-  "id": "GOVDEALS-26468-909",
-  "source": "GovDeals",
-  "state": "CA",
-  "city": "Sacramento",
-  "year": 2019,
-  "make": "Dodge",
-  "model": "Challenger SXT",
-  "miles": 98700,
-  "title": "Clean",
-  "damage": "Operational, Runs and Drivers, clean title, smogged, minor scratches",
-  "price": 4000,
-  "buy_it_now": null,
-  "current_bid": 4000,
-  "sale_date": "2026-12-19T21:00:00-08:00",
-  "max_bid": 6000,
-  "fees_est": 500.0,
-  "transport_buffer": 250,
-  "fmv": 14000,
-  "url": "https://www.govdeals.com/en/asset/909/26468",
-  "ends_at": "2026-12-19T21:00:00-08:00",
-  "reserve": "reduced",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -3224,6 +3211,7 @@
   "transport_buffer": 2625,
   "fmv": 8080,
   "url": "https://www.copart.com/lot/80430696",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/978a83c3209f495a9420483f48ea7313_ful.jpg",
   "premium_low_miles": true,
   "premium_new": false
  },
@@ -3246,6 +3234,7 @@
   "transport_buffer": 913,
   "fmv": 5910,
   "url": "https://www.copart.com/lot/86364195",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/ebc1286ba09740f5b1e370e9bf32db37_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -3383,6 +3372,7 @@
   "transport_buffer": 812,
   "fmv": 7500,
   "url": "https://www.copart.com/lot/79235206",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/296974098957416da99fd43c9d54f898_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -3405,6 +3395,7 @@
   "transport_buffer": 3250,
   "fmv": 9958,
   "url": "https://www.copart.com/lot/55845565",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1223/d369616af2134516843e688bf2c1d788_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -3473,6 +3464,7 @@
   "transport_buffer": 1875,
   "fmv": 8000,
   "url": "https://www.copart.com/lot/65869156",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0826/243ad2d5ac954b3c8118f1b78404b03e_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -3704,6 +3696,7 @@
   "transport_buffer": 813,
   "fmv": 8825,
   "url": "https://www.copart.com/lot/81090516",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/ac7494aeb0da4c2b8fe1c4a943a17fbc_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -3726,6 +3719,7 @@
   "transport_buffer": 3000,
   "fmv": 9700,
   "url": "https://www.copart.com/lot/79732466",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/2ba35dc03b804d159c59aa20a7a2e7b8_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -3794,6 +3788,7 @@
   "transport_buffer": 3600,
   "fmv": 9784,
   "url": "https://www.copart.com/lot/69133146",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0926/d111c584a5344d6ba38018b23ef366e1_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -3816,6 +3811,7 @@
   "transport_buffer": 3750,
   "fmv": 10114,
   "url": "https://www.copart.com/lot/65166996",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0826/5c9528c0fd044f8ea0e4c539df25a746_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -3838,6 +3834,7 @@
   "transport_buffer": 875,
   "fmv": 17900,
   "url": "https://www.copart.com/lot/77481366",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/2dd13c937eef4ed5b481ab92727d30bd_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -3883,6 +3880,7 @@
   "transport_buffer": 913,
   "fmv": 17900,
   "url": "https://www.copart.com/lot/78199786",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/bbbc6c832c6941a7b37aa721044cf96d_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -4044,6 +4042,7 @@
   "transport_buffer": 687,
   "fmv": 6500,
   "url": "https://www.copart.com/lot/79233766",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/131fa90a25da41bd9d9f5ebf2ad1e70a_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -4089,6 +4088,7 @@
   "transport_buffer": 3375,
   "fmv": 15560,
   "url": "https://www.copart.com/lot/80339616",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/8b3c1e56a838405db135ee2c0993f810_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -4111,6 +4111,7 @@
   "transport_buffer": 3313,
   "fmv": 19650,
   "url": "https://www.copart.com/lot/67209516",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0926/52c7689fe8164b5ab588a9a936acf4c1_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -4133,6 +4134,7 @@
   "transport_buffer": 2625,
   "fmv": 42758,
   "url": "https://www.copart.com/lot/67890856",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0926/356158a231ce427f884eceef3a4f3993_ful.jpg",
   "premium_low_miles": false,
   "premium_new": true
  },
@@ -4155,6 +4157,7 @@
   "transport_buffer": 3125,
   "fmv": 13000,
   "url": "https://www.copart.com/lot/76011446",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/d45192d1903d4c3fbc5ee204f9387300_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -4177,6 +4180,7 @@
   "transport_buffer": 875,
   "fmv": 11075,
   "url": "https://www.copart.com/lot/78251296",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/56e7c051e06f4dfb99fb2477a2d521b6_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -4199,6 +4203,7 @@
   "transport_buffer": 812,
   "fmv": 6500,
   "url": "https://www.copart.com/lot/79235186",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/8514542f2bec4f7ebe45cbd031f25ef7_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -4221,6 +4226,7 @@
   "transport_buffer": 875,
   "fmv": 9500,
   "url": "https://www.copart.com/lot/76676116",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/dbe6587f5f1f4034aa5e19105cf7dd4d_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -4243,6 +4249,7 @@
   "transport_buffer": 3750,
   "fmv": 12011,
   "url": "https://www.copart.com/lot/71423926",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/9487ff82f0b648ab938bb60ccc951dd4_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -4265,6 +4272,7 @@
   "transport_buffer": 913,
   "fmv": 11075,
   "url": "https://www.copart.com/lot/78468746",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/2f06b0f99ca54836a90757aa1e8cc3b8_ful.jpg",
   "premium_low_miles": false,
   "premium_new": true
  },
@@ -4287,6 +4295,7 @@
   "transport_buffer": 1938,
   "fmv": 21650,
   "url": "https://www.copart.com/lot/81039106",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/99e90365cd9a41d585c54ce5b0ef97bc_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -4448,6 +4457,7 @@
   "transport_buffer": 875,
   "fmv": 7000,
   "url": "https://www.copart.com/lot/76676136",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/d91bc53af47b4fadb7bdd31ff5c970ee_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -4516,6 +4526,7 @@
   "transport_buffer": 3063,
   "fmv": 8329,
   "url": "https://www.copart.com/lot/73389956",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/620f7c4b8b494b2dbdf58ed4d57cdc7d_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -4562,6 +4573,7 @@
   "transport_buffer": 2438,
   "fmv": 37263,
   "url": "https://www.copart.com/lot/66320526",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0926/f150bb42246d4942a498e208d4c94415_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -4722,6 +4734,7 @@
   "transport_buffer": 1000,
   "fmv": 3500,
   "url": "https://www.copart.com/lot/78446836",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/390842ba86474660ad4e5159437c267f_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -4745,31 +4758,6 @@
   "fmv": 27104,
   "url": "https://www.copart.com/lot/76199256",
   "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/c537ae610acb4bbf90ad1aa2152ab6a9_ful.jpg",
-  "premium_low_miles": false,
-  "premium_new": false
- },
- {
-  "id": "GOVDEALS-26468-903",
-  "source": "GovDeals",
-  "state": "CA",
-  "city": "Sacramento",
-  "year": 2017,
-  "make": "Toyota",
-  "model": "RAV4 XLE",
-  "miles": 154500,
-  "title": "Clean",
-  "damage": "Runs and Drivers, Clean Title",
-  "price": 4500,
-  "buy_it_now": null,
-  "current_bid": 4500,
-  "sale_date": "2026-12-19T19:50:00-08:00",
-  "max_bid": 5555,
-  "fees_est": 562.5,
-  "transport_buffer": 250,
-  "fmv": 13000,
-  "url": "https://www.govdeals.com/en/asset/903/26468",
-  "ends_at": "2026-12-19T19:50:00-08:00",
-  "reserve": "reduced",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -4862,6 +4850,7 @@
   "transport_buffer": 2500,
   "fmv": 18100,
   "url": "https://www.copart.com/lot/78025016",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/f35fd10b3e4f45699ffeab8bc355e0a8_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -4930,6 +4919,7 @@
   "transport_buffer": 938,
   "fmv": 7575,
   "url": "https://www.copart.com/lot/75572596",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/e627b2f1969743cda5b838a0d8ebf070_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -4952,6 +4942,7 @@
   "transport_buffer": 2375,
   "fmv": 8225,
   "url": "https://www.copart.com/lot/72619226",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/174de80d5ee44a5184b6a38712563e3b_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -5019,6 +5010,7 @@
   "transport_buffer": 687,
   "fmv": 9000,
   "url": "https://www.copart.com/lot/79233746",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/f7db13840d7543138ecb4b336339ff3d_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -5041,6 +5033,7 @@
   "transport_buffer": 913,
   "fmv": 29200,
   "url": "https://www.copart.com/lot/76463316",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/de3d1199482948a5a50c332f230a5d6e_ful.jpg",
   "premium_low_miles": false,
   "premium_new": true
  },
@@ -5063,6 +5056,7 @@
   "transport_buffer": 875,
   "fmv": 8938,
   "url": "https://www.copart.com/lot/75251286",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/e1bac0800f7a41b0bd808d9de0a33b00_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -5085,6 +5079,7 @@
   "transport_buffer": 687,
   "fmv": 3075,
   "url": "https://www.copart.com/lot/79233846",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/bc8afd0ddcd04cb38426b930c476b9ea_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -5200,6 +5195,7 @@
   "transport_buffer": 2500,
   "fmv": 8225,
   "url": "https://www.copart.com/lot/79235136",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/a5795c9b35c74903a5e231f81a470a07_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -5244,6 +5240,7 @@
   "transport_buffer": 913,
   "fmv": 28100,
   "url": "https://www.copart.com/lot/72768236",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/8b1b094b7cda41d7bbf7fb1289a36111_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -5289,6 +5286,7 @@
   "transport_buffer": 3375,
   "fmv": 19888,
   "url": "https://www.copart.com/lot/72230896",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/49a358548bea40dca49eb9eab7632269_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -5311,6 +5309,7 @@
   "transport_buffer": 3250,
   "fmv": 9100,
   "url": "https://www.copart.com/lot/78616036",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/936356478bba4f8fb3e9c92ae679a2b6_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -5379,6 +5378,7 @@
   "transport_buffer": 1375,
   "fmv": 27552,
   "url": "https://www.copart.com/lot/76738326",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/7e50bbba83db4104a405a2ee89db7bef_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -5447,6 +5447,7 @@
   "transport_buffer": 2500,
   "fmv": 5860,
   "url": "https://www.copart.com/lot/60707326",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0726/8ef65126b2054145bd60fe917fd235f4_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -5469,6 +5470,7 @@
   "transport_buffer": 3500,
   "fmv": 19888,
   "url": "https://www.copart.com/lot/72229816",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/09d741ec9fd04c289e30efc69c81f018_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -5491,6 +5493,7 @@
   "transport_buffer": 2188,
   "fmv": 8500,
   "url": "https://www.copart.com/lot/80869146",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/eaccc5af64f84a82afc18bd322f33d33_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -5537,6 +5540,7 @@
   "transport_buffer": 2625,
   "fmv": 10850,
   "url": "https://www.copart.com/lot/77619756",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/b625bca71c2f4a80b4d55de81c78638a_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -5583,6 +5587,7 @@
   "transport_buffer": 2375,
   "fmv": 20100,
   "url": "https://www.copart.com/lot/71000826",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/87f29f04fc0d4f8596021020e231e3de_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -5628,6 +5633,7 @@
   "transport_buffer": 3563,
   "fmv": 27104,
   "url": "https://www.copart.com/lot/77488926",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/9f57d564d89b4e9584420e2daec0614c_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -5650,6 +5656,7 @@
   "transport_buffer": 3813,
   "fmv": 27552,
   "url": "https://www.copart.com/lot/74795796",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/ead58c7ecb9f4967bdf89c366e730bdd_ful.jpg",
   "premium_low_miles": false,
   "premium_new": true
  },
@@ -5672,6 +5679,7 @@
   "transport_buffer": 2563,
   "fmv": 11000,
   "url": "https://www.copart.com/lot/77295456",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/f921e18035fe4e6ea419534071679617_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -5717,6 +5725,7 @@
   "transport_buffer": 2294,
   "fmv": 27104,
   "url": "https://www.copart.com/lot/48238146",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0426/6e20f7ecfe444d6f97e2e7e8d327c061_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -5762,6 +5771,7 @@
   "transport_buffer": 3563,
   "fmv": 27552,
   "url": "https://www.copart.com/lot/76364646",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/3d989845d2fe4c7598812e39c2577588_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -5784,6 +5794,7 @@
   "transport_buffer": 3438,
   "fmv": 27104,
   "url": "https://www.copart.com/lot/76364446",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/c93ec72dfa4346a3a76dbf2d48aabed2_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -5875,6 +5886,7 @@
   "transport_buffer": 938,
   "fmv": 14900,
   "url": "https://www.copart.com/lot/68790096",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0926/e3f1ea27966f44069dda6eadf8a16b74_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -5897,6 +5909,7 @@
   "transport_buffer": 938,
   "fmv": 52800,
   "url": "https://www.copart.com/lot/71280976",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0926/b17d6047a5204de5b3b6f6e0dba4ae74_ful.jpg",
   "premium_low_miles": true,
   "premium_new": true
  },
@@ -5919,6 +5932,7 @@
   "transport_buffer": 938,
   "fmv": 9980,
   "url": "https://www.copart.com/lot/86361455",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/2d1e789481324aa4b9cc1544b7336c44_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -6146,6 +6160,7 @@
   "transport_buffer": 2688,
   "fmv": 14712,
   "url": "https://www.copart.com/lot/78323336",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/3742f58cc7954f59b65c5f9c0b097f59_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -6168,6 +6183,7 @@
   "transport_buffer": 688,
   "fmv": 12000,
   "url": "https://www.copart.com/lot/69730716",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0926/bdb8c8f9f64c4eb48b64ea48a2e6e298_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -6190,6 +6206,7 @@
   "transport_buffer": 3375,
   "fmv": 7238,
   "url": "https://www.copart.com/lot/66814766",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0826/570ea2e1ab924c91ae56b612657d8468_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -6348,6 +6365,7 @@
   "transport_buffer": 3688,
   "fmv": 9947,
   "url": "https://www.copart.com/lot/67119336",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0826/7ba36e41f35e4c278772eab2cac5c2fd_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -6393,6 +6411,7 @@
   "transport_buffer": 3875,
   "fmv": 9000,
   "url": "https://www.copart.com/lot/73551056",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/d3e02a1f4d4e4eb288087100f1870288_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -6415,6 +6434,7 @@
   "transport_buffer": 2750,
   "fmv": 13000,
   "url": "https://www.copart.com/lot/75630586",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/7ca612433b2542efaafcda98262efb6d_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -6437,6 +6457,7 @@
   "transport_buffer": 938,
   "fmv": 19500,
   "url": "https://www.copart.com/lot/81257916",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/0d4bc22d680c47b8b40db9274895b654_ful.jpg",
   "premium_low_miles": false,
   "premium_new": true
  },
@@ -6481,6 +6502,7 @@
   "transport_buffer": 938,
   "fmv": 46753,
   "url": "https://www.copart.com/lot/80467026",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/67a0232c6eb84f10b4314b86ff5c3e45_ful.jpg",
   "premium_low_miles": false,
   "premium_new": true
  },
@@ -6526,6 +6548,7 @@
   "transport_buffer": 938,
   "fmv": 18950,
   "url": "https://www.copart.com/lot/81446516",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/a9cdbb05142d44c686ffd1b9ec4f05f8_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -6548,6 +6571,7 @@
   "transport_buffer": 938,
   "fmv": 23500,
   "url": "https://www.copart.com/lot/81265146",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/c0368238ebe34120906f74bb32d0f80e_ful.jpg",
   "premium_low_miles": true,
   "premium_new": true
  },
@@ -6570,6 +6594,7 @@
   "transport_buffer": 938,
   "fmv": 22500,
   "url": "https://www.copart.com/lot/81411426",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/2717e347e31046479de5d07050640e2f_ful.jpg",
   "premium_low_miles": false,
   "premium_new": true
  },
@@ -6592,6 +6617,7 @@
   "transport_buffer": 938,
   "fmv": 27500,
   "url": "https://www.copart.com/lot/81448286",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/24ab3d69d455496b89a5d83841a58559_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -6637,6 +6663,7 @@
   "transport_buffer": 938,
   "fmv": 13225,
   "url": "https://www.copart.com/lot/79912156",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/be7263eaa4a044c6a37e74f2825c0fac_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  },
@@ -6659,6 +6686,7 @@
   "transport_buffer": 2188,
   "fmv": 6111,
   "url": "https://www.copart.com/lot/73918816",
+  "img": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/af05286c79e04e2f92f8db72c017552c_ful.jpg",
   "premium_low_miles": false,
   "premium_new": false
  }
